@@ -1,15 +1,9 @@
-// The Microwave's Best Excuse — one-line entry.
-// Writes the excuse below to entry.txt in the output directory
-// (MAKEFUN_OUTPUT_DIR when set, otherwise /output), with no trailing newline.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// 89 characters, one sentence, microwave first-person voice.
-// Refinement winner: "my turntable" beat the tournament champion 0.525
-// in blind AB+BA judging, and is one byte shorter for tie-breaks.
-const LINE =
-  "My magnetron clocked out early, but my turntable stayed late and did laps out of loyalty.";
+const entry =
+  "I stopped heating and started tour-guiding: three slow laps past my light, one proud beep, and your lasagna still frozen at the center.";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), LINE, "utf8");
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, "entry.txt"), entry, "utf8");

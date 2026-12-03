@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Zikri167/makefun-microwave-excuse-01/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 [![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Zikri167/makefun-microwave-excuse-01/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-A one-line excuse from a microwave that stopped heating but kept spinning: its magnetron clocked out early while its loyal turntable stayed late doing laps. The program writes the 89-character line to entry.txt in the output directory.
+A one-line excuse from a microwave that stopped heating but kept spinning: its magnetron took the night off, so the burrito got spin class instead — three laps, one beep, still cold in the middle. The program writes the 120-character line to entry.txt in the output directory.
 
 ## Run it
 

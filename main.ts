@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "I stopped heating and started tour-guiding: three slow laps past my light, one proud beep, and your lasagna still frozen at the center.";
+  "My magnetron took the night off, so your burrito got spin class instead: three laps, one beep, still cold in the middle.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
